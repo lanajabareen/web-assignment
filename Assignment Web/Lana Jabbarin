@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assignment</title>
+
+    <style>
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background-color:black;
+            padding:15px;
+        }
+
+        .logo{
+            color:white;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        ul{
+            display:flex;
+            gap:20px;
+            list-style:none;
+            margin:0;
+            padding:0;
+        }
+
+        a{
+            color:white;
+            text-decoration:none;
+            transition:0.3s;
+        }
+
+        a:hover{
+            color:yellow;
+        }
+
+
+        .title{
+            text-align:center;
+            margin:20px 0;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(3, 1fr);
+            gap:15px;
+            padding:15px;
+        }
+
+        .card{
+            background-color:lightgray;
+            padding:10px;
+            text-align:center;
+        }
+
+        .card:first-child{
+            grid-column:span 2;
+        }
+
+
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+            border-radius:15px;
+            display:block;
+        }
+
+        .card p{
+            margin-top:10px;
+            font-size:14px;
+            color:#333;
+        }
+
+
+        @media (max-width:768px){
+
+            nav{
+                flex-direction:column;
+                align-items:center;
+            }
+
+            ul{
+                margin-top:10px;
+            }
+
+            .cards{
+                grid-template-columns:repeat(2, 1fr);
+            }
+
+        }
+
+
+
+        @media (max-width:600px){
+
+            nav{
+                flex-direction:column;
+                align-items:center;
+            }
+
+            ul{
+                flex-direction:column;
+                align-items:center;
+                gap:10px;
+                margin-top:10px;
+            }
+
+            .cards{
+                grid-template-columns:1fr;
+            }
+
+            .card:first-child{
+                grid-column:span 1;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Logo</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="title">Welcome to My Gallery</div>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+            <p>Mountain View</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e">
+            <p>Forest Nature</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+            <p>Sunset Landscape</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <p>Beach Ocean</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e">
+            <p>Calm Lake</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716">
+            <p>Road Journey</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
